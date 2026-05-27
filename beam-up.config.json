@@ -1,0 +1,13 @@
+{
+  "beam-up-sftp-utility-path": ".",
+  "host": "s33.wpx.net",
+  "port": "2222",
+  "user": "nc_sftp_deployer.ftp@namecheckup.com",
+  "folders-to-upload": "../namecheckup-frontend;../namecheckup-data",
+  "remote-base-path": "/wp-content/plugins/",
+  "includes": "",
+  "excludes": "#GIT_IGNORE#;#PHP_DEV_ONLY#;../namecheckup-data/vendor;../namecheckup-data/composer.json",
+  "force-includes": "assets/css/compiled-tailwind.css",
+  "mode": "full",
+  "delta-source": "git"
+}

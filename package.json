@@ -1,0 +1,22 @@
+{
+  "name": "beam-up-sftp",
+  "version": "0.1.0",
+  "description": "Upload changed files via SFTP, with git-based delta releases",
+  "private": true,
+  "main": "src/cli.js",
+  "bin": {
+    "beam-up-sftp": "src/cli.js",
+    "beam-up": "src/cli.js"
+  },
+  "scripts": {
+    "deploy": "node ./src/cli.js run",
+    "status": "node ./src/cli.js status",
+    "rerun": "node ./src/cli.js rerun"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ssh2-sftp-client": "^12.0.1"
+  }
+}
